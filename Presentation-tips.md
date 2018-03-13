@@ -1,0 +1,10 @@
+## Connect jupyter notebook
+`screen` allows for keeping a process running after closing terminal.
+
+1.  `ssh -L 8888:localhost:8888 {user}@{VM public ip address}`
+2.  `screen`
+3.  `jupyter notebook --no-browser`
+4.  `clt + a, d` to detach from screen
+5.  `screen -r` to resume
+6.  In browser go to [Jupyter Notebook](http://localhost:8888) might need the given token in the terminal
+7.  In the `/run/logs` folder run `tail -f logger_tourney.log` to see game play
