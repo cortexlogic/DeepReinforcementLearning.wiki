@@ -9,7 +9,8 @@
 6.  In browser go to [Jupyter Notebook](http://localhost:8888) might need the given token in the terminal
 7.  In the `/run/logs` folder run `tail -f logger_tourney.log` to see game play
 
-
+### Errors
 If there is an issue saying v4 nbformat onwards and notebooks don't open `An unknown error occurred while loading this notebook. This version can load notebook formats v4 or earlier. See the server log for details.`
 
 This seemed to work `cd $(jupyter --data-dir) mv nbsignatures.db nbsignatures.db.bak`
+It was actually caused by lack of disk space some sql.lite related issue.
