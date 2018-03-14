@@ -8,3 +8,8 @@
 5.  `screen -r` to resume
 6.  In browser go to [Jupyter Notebook](http://localhost:8888) might need the given token in the terminal
 7.  In the `/run/logs` folder run `tail -f logger_tourney.log` to see game play
+
+
+If there is an issue saying v4 nbformat onwards and notebooks don't open `An unknown error occurred while loading this notebook. This version can load notebook formats v4 or earlier. See the server log for details.`
+
+This seemed to work `cd $(jupyter --data-dir) mv nbsignatures.db nbsignatures.db.bak`
